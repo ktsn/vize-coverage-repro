@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@vitejs/plugin-vue": "6.1.1",
+    "@vitest/coverage-v8": "5.1.2",
+    "@vizejs/vite-plugin": "0.928.0",
+    "happy-dom": "21.0.4",
+    "vite": "8.4.5",
+    "vitest": "5.1.2",
+    "vize-old": "npm:@vizejs/vite-plugin@0.919.0",
+    "vue": "3.5.47",
+    "vue-router": "5.7.1"
+  }
+}
